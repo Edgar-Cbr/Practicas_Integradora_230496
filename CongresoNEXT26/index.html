@@ -3,41 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NEXT UTXJ 2026 · Bitácora de Edgar Cabrera Velázquez</title>
-<meta name="description" content="Conclusiones personales, puntos de interés y metas del 2.º Congreso Internacional NEXT UTXJ 2026.">
+<title>NEXT UTXJ 2026 · Dossier de Edgar Cabrera Velázquez</title>
+<meta name="description" content="Bitácora editorial interactiva, conclusiones y metas del 2.º Congreso Internacional NEXT UTXJ 2026 · Edgar Cabrera Velázquez.">
 <link rel="icon" href="assets/img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
-<header class="hud top">
-  <div class="brand"><img src="assets/img/logo.png" alt="2.º NEXT UTXJ Congreso Internacional 2026"><div><b>Bitácora NEXT 2026</b><span class="mono"><i class="pulse"></i>SYS.BITACORA // ACTIVE</span></div></div>
-  <div class="prog"><div class="segs" id="segs" aria-hidden="true"></div><div class="ctr mono" aria-live="polite"><b id="ctr">01</b> / <span id="tot">08</span></div></div>
-  <div class="acts">
-    <button id="snd" aria-pressed="false" title="Activar sonido">Sonido: off</button>
-    <button id="md">Descargar .md</button>
-    <button id="pr">Imprimir / PDF</button>
-    <button id="rs">Restaurar borrador</button>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-logo"><img src="assets/img/logo.png" alt="Logo NEXT UTXJ 2026"></div>
+      <div class="brand-copy">
+        <strong>NEXT UTXJ 2026</strong>
+        <span class="code">DOSSIER DE INGENIERÍA · IDGS 10A · 230496</span>
+      </div>
+    </div>
+
+    <div class="top-progress" aria-live="polite">
+      <div class="top-progress-meta">
+        <span id="topProgressText">0 / 0 listas</span>
+        <strong id="topProgressPct" class="code">0%</strong>
+      </div>
+      <div class="progress-track" aria-hidden="true"><i id="topProgressBar"></i></div>
+    </div>
+
+    <div class="actions">
+      <button id="themeBtn" class="btn-icon" aria-pressed="false" title="Cambiar entre tema oscuro y claro">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span>Tema</span>
+      </button>
+      <button id="viewBtn" class="btn-icon" aria-pressed="false" title="Alternar vista Mosaico / Agenda">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span id="viewLabel">Mosaico</span>
+      </button>
+      <button id="snd" class="btn-icon" aria-pressed="false" title="Activar o silenciar audio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        <span id="sndLabel">Audio: off</span>
+      </button>
+      <button id="md" class="btn-accent" title="Descargar bitácora en Markdown">Descargar .md</button>
+      <button id="pr" title="Imprimir o guardar como PDF">Imprimir / PDF</button>
+      <button id="rs" class="btn-ghost" title="Restaurar borrador inicial">Restaurar</button>
+    </div>
   </div>
 </header>
 
-<main id="stage" aria-label="Línea de tiempo del congreso">
-  <div id="bgt" aria-hidden="true"></div>
-  <div id="track"></div>
-  <div id="head" aria-hidden="true"></div>
-</main>
+<div class="shell">
+  <section class="bento-hero" id="heroSection" aria-label="Perfil del estudiante y resumen">
+    <article class="bento-card profile-card">
+      <div class="profile-head">
+        <figure class="avatar-wrap">
+          <img src="assets/img/edgar.jpg" alt="Foto de Edgar Cabrera Velázquez">
+          <figcaption class="code">ID 230496</figcaption>
+        </figure>
+        <div class="profile-fields">
+          <span class="eyebrow code">Estudiante · <span id="heroGroup">IDGS 10A</span></span>
+          <h1><input id="pfName" class="inline-input name" data-p="name" aria-label="Nombre del estudiante"></h1>
+          <input id="pfCareer" class="inline-input sub" data-p="career" aria-label="Carrera">
+        </div>
+      </div>
+      <div class="commitment-box">
+        <div class="commitment-head">
+          <label class="code" for="goal">Compromiso post-NEXT 2026</label>
+          <input id="pfGoalDate" class="inline-input date code" data-p="goalDate" aria-label="Fecha de la meta">
+        </div>
+        <textarea id="goal" data-p="goal" rows="3"></textarea>
+      </div>
+    </article>
 
-<footer class="hud bottom">
-  <div id="scrub" aria-label="Regla de tiempo"><div id="ruler"></div><div id="sn"></div><div id="sh"></div></div>
-  <div class="drow"><div class="days" id="days" role="group" aria-label="Día del congreso"></div><p class="hint mono">Rueda · arrastra · ← → · clic en una tarjeta para escribir</p></div>
-</footer>
+    <article class="bento-card metrics-card">
+      <div class="ring-panel">
+        <svg class="ring-svg" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="ring-bg" cx="60" cy="60" r="50"/>
+          <circle id="ringFg" class="ring-fg" cx="60" cy="60" r="50"/>
+        </svg>
+        <div class="ring-center">
+          <strong id="ringPct">0%</strong>
+          <span class="code">avance</span>
+        </div>
+      </div>
+      <div class="metrics-info">
+        <div class="kpi-row">
+          <div><b id="sN">0</b><span>/ <em id="sT">0</em> listas</span></div>
+          <div><b id="sW">0</b><span>palabras</span></div>
+        </div>
+        <div id="catBreakdown" class="cat-pills"></div>
+      </div>
+    </article>
+  </section>
 
+  <nav class="toolbar" aria-label="Navegación y filtros del congreso">
+    <div class="days-tabs" id="days" role="group" aria-label="Días del congreso"></div>
+    <div class="toolbar-controls">
+      <div class="filter-pills" id="filters" role="group" aria-label="Filtrar por tipo o asistencia"></div>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="search" id="search" placeholder="Buscar tema o ponente..." aria-label="Buscar ponencia o ponente">
+        <button id="clearSearch" type="button" aria-label="Limpiar búsqueda" hidden>✕</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="board-status code" id="boardStatus"></div>
+  <main id="board" class="board view-grid" aria-live="polite"></main>
+</div>
+
+<div id="backdrop" class="backdrop" hidden></div>
 <aside id="panel" aria-hidden="true" aria-label="Reflexión de la actividad"></aside>
 <div id="printDoc"></div>
 <div id="toast" class="toast" role="status"></div>
 
-<script src="js/data.js?v=4"></script>
-<script src="js/app.js?v=4"></script>
+<script src="js/data.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>
