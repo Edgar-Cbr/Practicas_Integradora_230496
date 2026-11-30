@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-const N = window.NEXT, E = N.EVENTS, KEY = 'next26-ecv-230496-v5';
+const N = window.NEXT, E = N.EVENTS, KEY = 'next26-ecv-230496-v6';
 const DAYS = { 23: 'Lun 23', 24: 'Mar 24', 25: 'Mié 25', 26: 'Jue 26', 27: 'Vie 27', all: 'Todos' };
 const DLONG = {
   23: 'Lunes 23 de noviembre',
@@ -11,8 +11,6 @@ const DLONG = {
 };
 const FILTERS = [
   ['all', 'Todas'],
-  ['att', 'Asistidas'],
-  ['pending', 'Por asistir'],
   ['Conferencia', 'Conferencias'],
   ['Magistral', 'Magistrales'],
   ['Taller', 'Talleres']
@@ -33,7 +31,7 @@ try { S = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 const val = (ev, k) => (S[ev.id] && k in S[ev.id]) ? S[ev.id][k] : (ev[k] || '');
-const att = ev => !ev.x && (S[ev.id] && 'att' in S[ev.id] ? S[ev.id].att : !!ev.att);
+const att = ev => !ev.x;
 const pf = k => (S.profile && k in S.profile) ? S.profile[k] : N.PROFILE[k];
 const done = ev => att(ev) && FL.every(([k]) => val(ev, k).trim().length >= 20);
 const nWords = ev => FL.map(([k]) => val(ev, k)).join(' ').split(/\s+/).filter(Boolean).length;
@@ -164,8 +162,6 @@ function visibleEvents() {
   const q = Q.trim().toLowerCase();
   return E.filter(ev => {
     if (D !== 'all' && ev.day !== D) return false;
-    if (F === 'att' && !att(ev)) return false;
-    if (F === 'pending' && (att(ev) || ev.x)) return false;
     if ((F === 'Conferencia' || F === 'Magistral' || F === 'Taller') && ev.kind !== F) return false;
     if (!q) return true;
     const hay = `${ev.title} ${ev.who} ${ev.place} ${ev.kind} ${val(ev, 'c')} ${val(ev, 'i')} ${val(ev, 'g')}`.toLowerCase();
@@ -209,7 +205,7 @@ function cardHTML(ev, i) {
     <div class="ecard-foot">
       <div class="pips" title="Conclusión · Puntos de interés · Meta">${ev.x ? '' : pips}</div>
       <div class="ecard-actions">
-        ${ev.x ? '' : `<button type="button" class="att-toggle ${a ? 'on' : ''}" data-att="${ev.id}" title="Marcar o desmarcar asistencia">${a ? '✓ Asistí' : '+ Asistiré'}</button>`}
+        ${ev.x ? '' : '<span class="att-badge">✓ Asistencia registrada</span>'}
         <span class="status-label">${st.label}</span>
       </div>
     </div>
@@ -269,13 +265,9 @@ function show(id) {
   </div>
   <div class="panel-hero">${av(ev)}<div><h2>${esc(ev.title)}</h2></div></div>
   <p class="panel-sub">${esc(whoT(ev))} · ${esc(ev.kind)} · ${esc(loc(ev))}</p>
-  <label class="chk-card">
-    <span>Asistí a esta actividad</span>
-    <input type="checkbox" id="att" ${on ? 'checked' : ''}>
-  </label>
-  ${ev.note && on ? `<p class="note">${esc(ev.note)}</p>` : ''}
-  ${on
-    ? FL.map(([k, l, h]) => {
+  <div class="att-badge panel-att">✓ Asistencia registrada</div>
+  ${ev.note ? `<p class="note">${esc(ev.note)}</p>` : ''}
+  ${FL.map(([k, l, h]) => {
       const txt = val(ev, k);
       const len = txt.trim().length;
       return `<div class="field-group">
@@ -286,8 +278,7 @@ function show(id) {
         <small>${h}</small>
         <textarea id="f${k}" data-k="${k}">${esc(txt)}</textarea>
       </div>`;
-    }).join('')
-    : '<p class="note">Activa «Asistí a esta actividad» para redactar tu conclusión, puntos de interés y meta personal.</p>'}
+    }).join('')}
   <div class="spec code" id="spec"></div>
   <div class="pn">
     <button id="pv" class="code" ${idx <= 0 ? 'disabled' : ''}>‹ Anterior</button>
@@ -300,13 +291,6 @@ function show(id) {
   $('#px').onclick = closePanel;
   $('#pv').onclick = () => step(-1);
   $('#nx').onclick = () => step(1);
-  $('#att').onchange = e => {
-    (S[ev.id] = S[ev.id] || {}).att = e.target.checked;
-    save();
-    sfx('click');
-    show(id);
-    refreshAll();
-  };
   $$('textarea', panel).forEach(grow);
   panel.scrollTop = 0;
   updateSpec();
@@ -364,18 +348,6 @@ backdrop.addEventListener('click', closePanel);
 
 /* eventos tablero y filtros */
 $('#board').addEventListener('click', e => {
-  const attBtn = e.target.closest('[data-att]');
-  if (attBtn) {
-    e.stopPropagation();
-    const id = attBtn.dataset.att;
-    const ev = E.find(x => x.id === id);
-    if (!ev) return;
-    (S[id] = S[id] || {}).att = !att(ev);
-    save();
-    sfx('click');
-    refreshAll();
-    return;
-  }
   const card = e.target.closest('.ecard[data-id]');
   if (card) show(card.dataset.id);
 });
