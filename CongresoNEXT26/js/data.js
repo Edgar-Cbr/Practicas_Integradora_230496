@@ -1,4 +1,4 @@
-/* Contenido del congreso alineado al boleto oficial. Edita aquí textos o agrega actividades. att:1 = asistí. */
+/* Contenido del congreso: actividades asistidas del boleto oficial + miércoles y viernes completos. */
 window.NEXT={
  "PROFILE": {
   "name": "Edgar Cabrera Velázquez",
@@ -9,19 +9,6 @@ window.NEXT={
   "goalDate": "Meta al cierre del cuatrimestre · diciembre de 2026"
  },
  "EVENTS": [
-  {
-   "id": "m01",
-   "day": 23,
-   "t": "09:00",
-   "e": "10:00",
-   "kind": "Conferencia",
-   "mode": "Virtual",
-   "place": "Conferencia Virtual",
-   "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
-   "who": "Dr. Victor Giovanni Morales Trujillo",
-   "photo": "",
-   "att": 0
-  },
   {
    "id": "m02",
    "day": 23,
@@ -87,45 +74,6 @@ window.NEXT={
    "g": "Diseñar primero el diagrama o borrador de arquitectura por cuenta propia antes de consultar asistentes de IA, guardando el historial de prompts clave en cada práctica."
   },
   {
-   "id": "m06",
-   "day": 23,
-   "t": "15:00",
-   "e": "16:00",
-   "kind": "Conferencia",
-   "mode": "Virtual",
-   "place": "Conferencia virtual",
-   "title": "IA en entornos de desarrollo reales",
-   "who": "I.S.C Irving Jahir Ramírez Flores",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "m07",
-   "day": 23,
-   "t": "16:00",
-   "e": "17:00",
-   "kind": "Conferencia",
-   "mode": "Virtual",
-   "place": "Conferencia Virtual",
-   "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
-   "who": "Mtro. Alexander Agudelo Cardenas",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "m08",
-   "day": 23,
-   "t": "17:00",
-   "e": "18:00",
-   "kind": "Conferencia",
-   "mode": "Virtual",
-   "place": "Conferencia Virtual",
-   "title": "Análisis de datos para la toma de decisiones estratégicas",
-   "who": "Dra. Lesly Katherin Herrera Riveros",
-   "photo": "",
-   "att": 0
-  },
-  {
    "id": "t01",
    "day": 24,
    "t": "09:30",
@@ -142,110 +90,6 @@ window.NEXT={
    "g": "Afrontar los retos técnicos y presentaciones de proyecto con actitud positiva, resiliencia y preparación constante."
   },
   {
-   "id": "t02",
-   "day": 24,
-   "t": "09:00",
-   "e": "13:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 1",
-   "title": "Construcción de aplicaciones Web modernas con Django y MySQL",
-   "who": "Dr. Franco Rojas López",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t03",
-   "day": 24,
-   "t": "09:00",
-   "e": "12:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 2",
-   "title": "Uso de GitHub para control de versiones y manejo de código",
-   "who": "I.T.I.C. Luis Alberto Flores Velázquez",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t04",
-   "day": 24,
-   "t": "09:00",
-   "e": "12:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio de cómputo 3 - TI",
-   "title": "Máster class de robótica con IA",
-   "who": "Dr. Omar Arturo Dominguez Ramírez",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t05",
-   "day": 24,
-   "t": "09:00",
-   "e": "12:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 4",
-   "title": "Fundamentos de DFMA para la innovación",
-   "who": "Dr. Eduardo Alvarado Santos",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t06",
-   "day": 24,
-   "t": "09:00",
-   "e": "12:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 6",
-   "title": "Inkscape: diseño gráfico vectorial",
-   "who": "M.T.I. Ricardo Luna Santos",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t07",
-   "day": 24,
-   "t": "12:00",
-   "e": "15:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 6",
-   "title": "Anatomía de una idea: un recorrido por el proceso creativo de la ilustración",
-   "who": "Lic. Fernanda Flores Negrete",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t08",
-   "day": 24,
-   "t": "13:00",
-   "e": "17:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio de idiomas",
-   "title": "Programar es lo fácil, lo difícil es entender qué quiere el cliente",
-   "who": "Ing. Daniel Abinadab Arista Romero",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "t09",
-   "day": 24,
-   "t": "13:00",
-   "e": "17:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 1",
-   "title": "Evitando el desvelo: armando tu infraestructura segura y disponible",
-   "who": "Ing. Iván Ernesto López Flores",
-   "photo": "",
-   "att": 0
-  },
-  {
    "id": "t10",
    "day": 24,
    "t": "13:00",
@@ -260,19 +104,6 @@ window.NEXT={
    "c": "Un error 500 en producción no es solo un fallo técnico: cada minuto de indisponibilidad representa pérdida directa de dinero, confianza y usuarios. Tener logs estructurados, monitoreo y manejo controlado de excepciones convierte una crisis en una respuesta rápida y ordenada.",
    "i": "• Impacto económico y operativo del tiempo caído (downtime) en sistemas productivos.\n• Diagnóstico ágil de fallos en servidor: trazabilidad, logs y códigos de estado HTTP.\n• Estrategias preventivas: validaciones, healthchecks, respaldos y planes de rollback.",
    "g": "Implementar logging estructurado, endpoints de healthcheck y manejo centralizado de errores en mis APIs con Node.js y FastAPI para reducir tiempos de diagnóstico."
-  },
-  {
-   "id": "t11",
-   "day": 24,
-   "t": "13:00",
-   "e": "17:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 4",
-   "title": "De Junior a Arquitecto de Software",
-   "who": "Ing. Luis Alejandro Gómez Santillán",
-   "photo": "",
-   "att": 0
   },
   {
    "id": "w01",
@@ -369,110 +200,6 @@ window.NEXT={
    "c": "Procesar señales fisiológicas mediante IA permite detectar eventos de apnea del sueño de manera continua y menos invasiva, agilizando análisis clínicos que manualmente toman horas de revisión.",
    "i": "• Análisis de señales biomédicas y series de tiempo durante el descanso.\n• Automatización de detección de episodios y reducción de carga manual para especialistas.\n• Oportunidades interdisciplinarias entre ingeniería de software, datos y salud.",
    "g": "Explorar librerías de Python para filtrado y análisis de señales y series temporales aplicables a datos de sensores."
-  },
-  {
-   "id": "j01",
-   "day": 26,
-   "t": "07:00",
-   "e": "11:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 3",
-   "title": "Conociendo BigQuery y SQL en la nube",
-   "who": "Ing. Ángel Iván Pérez Morales",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "j02",
-   "day": 26,
-   "t": "08:00",
-   "e": "10:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 1",
-   "title": "Ingeniería de Prompts y LLMs con Python (I)",
-   "who": "M.C.I.C. Alan Carlos Curiel Consuelos; M.C.C. Antonello Garibaldi Rodríguez; D.C.C. Emmanuel Alejandro Ruiz Fonseca",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "j03",
-   "day": 26,
-   "t": "08:00",
-   "e": "10:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 2",
-   "title": "De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (I)",
-   "who": "D.C.C. Gerardo Acevedo Sánchez; D.C.C. Rodolfo Salgado Rivera; Dr. Cornelio Yáñez Márquez (CIC-IPN)",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "j04",
-   "day": 26,
-   "t": "09:00",
-   "e": "",
-   "kind": "Magistral",
-   "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Construyendo tu ventaja desde cero",
-   "who": "Adolfo Lazzari",
-   "photo": "adolfo",
-   "att": 0
-  },
-  {
-   "id": "j05",
-   "day": 26,
-   "t": "11:00",
-   "e": "13:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 1",
-   "title": "Ingeniería de Prompts y LLMs con Python (II)",
-   "who": "M.C.I.C. Alan Carlos Curiel Consuelos; M.C.C. Antonello Garibaldi Rodríguez; D.C.C. Emmanuel Alejandro Ruiz Fonseca",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "j06",
-   "day": 26,
-   "t": "11:00",
-   "e": "13:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 2",
-   "title": "De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (II)",
-   "who": "D.C.C. Gerardo Acevedo Sánchez; D.C.C. Rodolfo Salgado Rivera; Dr. Cornelio Yáñez Márquez (CIC-IPN)",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "j07",
-   "day": 26,
-   "t": "13:00",
-   "e": "17:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 2",
-   "title": "Pensamiento computacional práctico: decisiones, bucles y modularidad",
-   "who": "M.T.I. Cupertino Luna Trejo",
-   "photo": "",
-   "att": 0
-  },
-  {
-   "id": "j08",
-   "day": 26,
-   "t": "13:00",
-   "e": "16:00",
-   "kind": "Taller",
-   "mode": "Presencial",
-   "place": "Laboratorio 6",
-   "title": "Del concepto al prototipo: diseño UI/UX ágil con inteligencia artificial",
-   "who": "Ing. Arantxa Pérez Castillo",
-   "photo": "",
-   "att": 0
   },
   {
    "id": "j09",

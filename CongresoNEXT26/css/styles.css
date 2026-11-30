@@ -760,22 +760,23 @@ button:active { transform: scale(0.98); }
   align-items: center;
   gap: 8px;
 }
-.att-toggle {
+.att-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding: 3px 9px;
   border-radius: 999px;
   font-family: "Fira Code", monospace;
   font-size: 10.5px;
-  border: 1px solid var(--border);
-  color: var(--mut);
-}
-.att-toggle:hover {
-  border-color: var(--primary);
-  color: var(--primary);
-}
-.att-toggle.on {
   background: rgba(16, 185, 129, 0.14);
-  border-color: rgba(16, 185, 129, 0.4);
+  border: 1px solid rgba(16, 185, 129, 0.38);
   color: var(--emerald);
+}
+.panel-att {
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
 }
 .status-label {
   font-family: "Fira Code", monospace;
@@ -899,25 +900,6 @@ button:active { transform: scale(0.98); }
   margin: 0 0 14px;
   color: var(--mut);
   font-size: 13.5px;
-}
-
-.chk-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 12px 14px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: var(--input-bg);
-  font-weight: 600;
-  font-size: 13.5px;
-  cursor: pointer;
-}
-.chk-card input {
-  width: 19px;
-  height: 19px;
-  accent-color: var(--emerald);
 }
 
 .note {
