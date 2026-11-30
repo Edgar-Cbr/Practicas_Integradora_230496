@@ -1,4 +1,4 @@
-/* Contenido del congreso. Edita aquí textos o agrega actividades. att:1 = asistí. */
+/* Contenido del congreso alineado al boleto oficial. Edita aquí textos o agrega actividades. att:1 = asistí. */
 window.NEXT={
  "PROFILE": {
   "name": "Edgar Cabrera Velázquez",
@@ -16,14 +16,11 @@ window.NEXT={
    "e": "10:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
+   "place": "Conferencia Virtual",
    "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
-   "who": "Dr. Víctor Giovanni Morales Trujillo",
+   "who": "Dr. Victor Giovanni Morales Trujillo",
    "photo": "",
-   "att": 1,
-   "c": "Comprendí que el Procesamiento de Lenguaje Natural en español requiere ir mucho más allá de traducir pipelines diseñados para inglés. La riqueza morfológica, los regionalismos y la ambigüedad contextual obligan a trabajar con tokenizadores y modelos entrenados en corpus en español para interpretar correctamente la intención del usuario.",
-   "i": "• Retos lingüísticos del español: conjugaciones, género gramatical, sarcasmo y modismos regionales.\n• Evolución técnica: desde representaciones clásicas (bag-of-words, TF-IDF) hasta embeddings densos y Transformers en español como BETO o MarIA.\n• Casos de uso en backend y producto: análisis de reseñas, clasificación de tickets y extracción de entidades.",
-   "g": "Implementar un prototipo de servicio en FastAPI con spaCy o Hugging Face usando un modelo preentrenado en español para clasificar comentarios o reseñas reales."
+   "att": 0
   },
   {
    "id": "m02",
@@ -32,8 +29,8 @@ window.NEXT={
    "e": "11:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
-   "title": "Innovación digital con IA responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
+   "place": "Conferencia Virtual",
+   "title": "Innovación digital con Inteligencia Artificial responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
    "who": "Dra. Yenny Villuendas-Rey",
    "photo": "",
    "att": 1,
@@ -48,7 +45,7 @@ window.NEXT={
    "e": "12:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
+   "place": "Conferencia Virtual",
    "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
    "who": "Mtra. Erika Vilches González",
    "photo": "erika",
@@ -64,9 +61,9 @@ window.NEXT={
    "e": "14:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
-   "title": "Hackeando Mentes: La ingeniería social y su impacto en México",
-   "who": "MGTI. Ricardo Luis Ignacio Sánchez",
+   "place": "Conferencia virtual",
+   "title": "Hackeando Mentes: La ingeniería Social y su impacto en México",
+   "who": "MGTI Ricardo Luis Ignacio Sánchez",
    "photo": "",
    "att": 1,
    "c": "La seguridad de una aplicación no termina en el cifrado ni en los firewalls: el eslabón humano suele ser la puerta de entrada más explotada. La urgencia artificial y la suplantación potenciadas con IA hacen indispensable reforzar tanto hábitos personales como flujos de verificación en software.",
@@ -80,9 +77,9 @@ window.NEXT={
    "e": "15:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
+   "place": "Conferencia Virtual",
    "title": "Ask Me Anything: Pregunta lo que quieras a un Ex-Googler y emprendedor en IA Responsable",
-   "who": "Dr. Héctor Pérez-Urbina",
+   "who": "Dr. Héctor Manuel Pérez Urbina",
    "photo": "hector",
    "att": 1,
    "c": "El concepto de \"rendición cognitiva\" resume el riesgo de dejar de razonar por comodidad al usar LLMs. La IA debe potenciar mi criterio técnico y velocidad de aprendizaje, nunca sustituir el diseño propio ni la comprensión profunda del problema.",
@@ -96,14 +93,11 @@ window.NEXT={
    "e": "16:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
+   "place": "Conferencia virtual",
    "title": "IA en entornos de desarrollo reales",
-   "who": "Ing. Irving Jahir Ramirez Flores",
+   "who": "I.S.C Irving Jahir Ramírez Flores",
    "photo": "",
-   "att": 1,
-   "c": "En producción, copiar y pegar código generado por IA sin entender sus efectos secundarios termina costando más tiempo en depuración y deuda técnica. El verdadero ahorro está en usarla para acelerar pruebas unitarias, refactorizaciones acotadas y revisión de casos borde.",
-   "i": "• Flujos efectivos con IA en equipos reales: generación de tests, refactorización guiada y prototipado rápido.\n• Responsabilidad del desarrollador sobre cada commit que sube al repositorio.\n• Importancia de construir proyectos personales reales en GitHub durante la universidad.",
-   "g": "Incluir suites de pruebas unitarias (Jest/PyTest) en mis APIs y revisar línea por línea cada cambio antes de hacer commit y push."
+   "att": 0
   },
   {
    "id": "m07",
@@ -112,14 +106,11 @@ window.NEXT={
    "e": "17:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
+   "place": "Conferencia Virtual",
    "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
    "who": "Mtro. Alexander Agudelo Cardenas",
    "photo": "",
-   "att": 1,
-   "c": "Integrar comandos en lenguaje natural con aprendizaje por demostración permite que un robot móvil combine percepción sensorial y políticas de decisión modulares. Separar primitivas de movimiento de la capa de decisión hace el sistema mucho más mantenible y extensible.",
-   "i": "• Arquitectura multimodal: traducción de lenguaje natural + lectura de sensores + política de decisión.\n• Uso de primitivas de movimiento reutilizables y plataforma PiCar.\n• Flujo de desarrollo embebido y pruebas de firmware con PlatformIO.",
-   "g": "Explorar PlatformIO para integrar un microcontrolador con sensores básicos y comunicar lecturas hacia una API local."
+   "att": 0
   },
   {
    "id": "m08",
@@ -128,26 +119,27 @@ window.NEXT={
    "e": "18:00",
    "kind": "Conferencia",
    "mode": "Virtual",
-   "place": "Virtual",
+   "place": "Conferencia Virtual",
    "title": "Análisis de datos para la toma de decisiones estratégicas",
    "who": "Dra. Lesly Katherin Herrera Riveros",
    "photo": "",
-   "att": 1,
-   "c": "Tomar decisiones basadas en datos reduce la incertidumbre, pero exige validar la calidad de las fuentes, las métricas elegidas y el contexto financiero o operativo. Una gráfica mal escalada o un promedio engañoso pueden inducir errores estratégicos graves.",
-   "i": "• Diferencia entre rentabilidad contable y flujo de caja operativo.\n• Riesgos de interpretar promedios o visualizaciones con escalas manipuladas.\n• Responsabilidad ética y legal de quien interpreta y decide sobre los resultados analíticos.",
-   "g": "Validar siempre origen, limpieza y escalas al construir dashboards o endpoints de métricas en mis proyectos."
+   "att": 0
   },
   {
    "id": "t01",
    "day": 24,
-   "t": "09:00",
-   "e": "10:00",
+   "t": "09:30",
+   "e": "10:30",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Que nadie robe tu sonrisa",
-   "who": "Paco de las empanadas",
-   "photo": "paco"
+   "place": "Cancha techada de la UTXJ",
+   "title": "Qué nadie robe tu sonrisa",
+   "who": "Francisco Xavier Callejas Ramírez",
+   "photo": "paco",
+   "att": 1,
+   "c": "La actitud frente a la adversidad, la resiliencia y la autenticidad al comunicar marcan la diferencia tanto en el emprendimiento como en los proyectos de ingeniería. Mantener el entusiasmo y no rendirse ante las críticas impulsa el crecimiento personal y profesional.",
+   "i": "• Historia de perseverancia y conexión genuina con las personas al emprender.\n• Cómo convertir momentos difíciles o de burla en motor para mejorar.\n• Importancia de la comunicación efectiva y la seguridad personal al presentar una idea.",
+   "g": "Afrontar los retos técnicos y presentaciones de proyecto con actitud positiva, resiliencia y preparación constante."
   },
   {
    "id": "t02",
@@ -159,7 +151,8 @@ window.NEXT={
    "place": "Laboratorio 1",
    "title": "Construcción de aplicaciones Web modernas con Django y MySQL",
    "who": "Dr. Franco Rojas López",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t03",
@@ -171,7 +164,8 @@ window.NEXT={
    "place": "Laboratorio 2",
    "title": "Uso de GitHub para control de versiones y manejo de código",
    "who": "I.T.I.C. Luis Alberto Flores Velázquez",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t04",
@@ -184,10 +178,7 @@ window.NEXT={
    "title": "Máster class de robótica con IA",
    "who": "Dr. Omar Arturo Dominguez Ramírez",
    "photo": "",
-   "att": 1,
-   "c": "La robótica con IA conecta de forma práctica la lectura de sensores en tiempo real, el procesamiento inteligente de señales y la respuesta sobre actuadores físicos. Verlo aplicado refuerza la importancia de probar módulo por módulo antes de integrar todo el sistema.",
-   "i": "• Integración hardware-software: sensores, controladores, modelos de decisión y actuadores.\n• Calibración e iteración rápida con pruebas pequeñas y controladas.\n• Conexión directa con arquitecturas de navegación inteligente vistas en las ponencias virtuales.",
-   "g": "Documentar en GitHub un ejercicio práctico de lectura de sensores y lógica de control modular."
+   "att": 0
   },
   {
    "id": "t05",
@@ -199,7 +190,8 @@ window.NEXT={
    "place": "Laboratorio 4",
    "title": "Fundamentos de DFMA para la innovación",
    "who": "Dr. Eduardo Alvarado Santos",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t06",
@@ -211,7 +203,8 @@ window.NEXT={
    "place": "Laboratorio 6",
    "title": "Inkscape: diseño gráfico vectorial",
    "who": "M.T.I. Ricardo Luna Santos",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t07",
@@ -223,7 +216,8 @@ window.NEXT={
    "place": "Laboratorio 6",
    "title": "Anatomía de una idea: un recorrido por el proceso creativo de la ilustración",
    "who": "Lic. Fernanda Flores Negrete",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t08",
@@ -235,7 +229,8 @@ window.NEXT={
    "place": "Laboratorio de idiomas",
    "title": "Programar es lo fácil, lo difícil es entender qué quiere el cliente",
    "who": "Ing. Daniel Abinadab Arista Romero",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t09",
@@ -247,7 +242,8 @@ window.NEXT={
    "place": "Laboratorio 1",
    "title": "Evitando el desvelo: armando tu infraestructura segura y disponible",
    "who": "Ing. Iván Ernesto López Flores",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "t10",
@@ -256,10 +252,14 @@ window.NEXT={
    "e": "17:00",
    "kind": "Taller",
    "mode": "Presencial",
-   "place": "Laboratorio 3",
+   "place": "Laboratorio de Cómputo 3",
    "title": "Error 500: tic, tac, $$",
    "who": "Ing. Noé Aguilar Farias",
-   "photo": ""
+   "photo": "",
+   "att": 1,
+   "c": "Un error 500 en producción no es solo un fallo técnico: cada minuto de indisponibilidad representa pérdida directa de dinero, confianza y usuarios. Tener logs estructurados, monitoreo y manejo controlado de excepciones convierte una crisis en una respuesta rápida y ordenada.",
+   "i": "• Impacto económico y operativo del tiempo caído (downtime) en sistemas productivos.\n• Diagnóstico ágil de fallos en servidor: trazabilidad, logs y códigos de estado HTTP.\n• Estrategias preventivas: validaciones, healthchecks, respaldos y planes de rollback.",
+   "g": "Implementar logging estructurado, endpoints de healthcheck y manejo centralizado de errores en mis APIs con Node.js y FastAPI para reducir tiempos de diagnóstico."
   },
   {
    "id": "t11",
@@ -271,7 +271,8 @@ window.NEXT={
    "place": "Laboratorio 4",
    "title": "De Junior a Arquitecto de Software",
    "who": "Ing. Luis Alejandro Gómez Santillán",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "w01",
@@ -297,7 +298,7 @@ window.NEXT={
    "kind": "Conferencia",
    "mode": "Presencial",
    "place": "Centro Cultural Xicotepec",
-   "title": "Estado actual de la Inteligencia Artificial",
+   "title": "Estado Actual de la Inteligencia Artificial",
    "who": "Dr. Felix Agustín Castro Espinoza",
    "photo": "",
    "att": 1,
@@ -345,7 +346,7 @@ window.NEXT={
    "kind": "Conferencia",
    "mode": "Presencial",
    "place": "Centro Cultural Xicotepec",
-   "title": "La transición hacia el diagnóstico médico aumentado por IA",
+   "title": "La transición hacia el diagnóstico Médico Aumentado por IA",
    "who": "Dr. Antonio Alarcón Paredes",
    "photo": "",
    "att": 1,
@@ -361,7 +362,7 @@ window.NEXT={
    "kind": "Conferencia",
    "mode": "Presencial",
    "place": "Centro Cultural Xicotepec",
-   "title": "Descifrando el sueño: el impacto de la Inteligencia Artificial en la apnea obstructiva",
+   "title": "Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva",
    "who": "Dr. Elías Jesús Ventura Molina",
    "photo": "",
    "att": 1,
@@ -379,7 +380,8 @@ window.NEXT={
    "place": "Laboratorio 3",
    "title": "Conociendo BigQuery y SQL en la nube",
    "who": "Ing. Ángel Iván Pérez Morales",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j02",
@@ -391,7 +393,8 @@ window.NEXT={
    "place": "Laboratorio 1",
    "title": "Ingeniería de Prompts y LLMs con Python (I)",
    "who": "M.C.I.C. Alan Carlos Curiel Consuelos; M.C.C. Antonello Garibaldi Rodríguez; D.C.C. Emmanuel Alejandro Ruiz Fonseca",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j03",
@@ -403,7 +406,8 @@ window.NEXT={
    "place": "Laboratorio 2",
    "title": "De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (I)",
    "who": "D.C.C. Gerardo Acevedo Sánchez; D.C.C. Rodolfo Salgado Rivera; Dr. Cornelio Yáñez Márquez (CIC-IPN)",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j04",
@@ -416,10 +420,7 @@ window.NEXT={
    "title": "Construyendo tu ventaja desde cero",
    "who": "Adolfo Lazzari",
    "photo": "adolfo",
-   "att": 1,
-   "c": "Construir una ventaja profesional no depende de tener las condiciones ideales desde el día uno, sino de la constancia para ejecutar proyectos reales, documentar lo aprendido y generar relaciones profesionales genuinas.",
-   "i": "• Mentalidad de ejecución temprana con los recursos disponibles.\n• Diferenciación mediante portafolio verificable y aprendizaje continuo.\n• Importancia de comunicar con claridad el valor de lo que construimos.",
-   "g": "Mantener mis repositorios en GitHub ordenados, documentados con README claros y listos como portafolio profesional rumbo a estadías y empleo."
+   "att": 0
   },
   {
    "id": "j05",
@@ -431,7 +432,8 @@ window.NEXT={
    "place": "Laboratorio 1",
    "title": "Ingeniería de Prompts y LLMs con Python (II)",
    "who": "M.C.I.C. Alan Carlos Curiel Consuelos; M.C.C. Antonello Garibaldi Rodríguez; D.C.C. Emmanuel Alejandro Ruiz Fonseca",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j06",
@@ -443,7 +445,8 @@ window.NEXT={
    "place": "Laboratorio 2",
    "title": "De los datos a la predicción: modelos de Machine Learning con Scikit-Learn (II)",
    "who": "D.C.C. Gerardo Acevedo Sánchez; D.C.C. Rodolfo Salgado Rivera; Dr. Cornelio Yáñez Márquez (CIC-IPN)",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j07",
@@ -455,7 +458,8 @@ window.NEXT={
    "place": "Laboratorio 2",
    "title": "Pensamiento computacional práctico: decisiones, bucles y modularidad",
    "who": "M.T.I. Cupertino Luna Trejo",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j08",
@@ -467,7 +471,8 @@ window.NEXT={
    "place": "Laboratorio 6",
    "title": "Del concepto al prototipo: diseño UI/UX ágil con inteligencia artificial",
    "who": "Ing. Arantxa Pérez Castillo",
-   "photo": ""
+   "photo": "",
+   "att": 0
   },
   {
    "id": "j09",
@@ -476,10 +481,14 @@ window.NEXT={
    "e": "18:00",
    "kind": "Taller",
    "mode": "Presencial",
-   "place": "Laboratorio 1",
-   "title": "Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real (caso OrbitaKids)",
+   "place": "Laboratorio de cómputo 1 - TI",
+   "title": "Houston, tenemos un bug: pruebas automatizadas y observabilidad en una app real, caso de uso OrbitaKids",
    "who": "Ing. René Jesús Nochebuena Guerrero",
-   "photo": ""
+   "photo": "",
+   "att": 1,
+   "c": "En una aplicación real en producción, detectar un bug antes de que afecte a los usuarios depende de combinar pruebas automatizadas sólidas con observabilidad (logs, métricas y trazas). El caso de OrbitaKids dejó claro que probar solo en local no basta cuando hay usuarios reales interactuando.",
+   "i": "• Pirámide de pruebas aplicadas a un producto real (unitarias, integración y end-to-end).\n• Observabilidad práctica: rastreo de errores en tiempo real, contexto de fallo y métricas de salud.\n• Lecciones del caso OrbitaKids para reproducir y prevenir regresiones.",
+   "g": "Integrar pruebas automatizadas en el pipeline CI y configurar monitoreo/telemetría de errores en nuestros proyectos web y móviles."
   },
   {
    "id": "v01",
@@ -488,56 +497,24 @@ window.NEXT={
    "e": "10:30",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Si todo está saliendo bien, algo estás haciendo mal",
-   "who": "Rafa Carbajal",
-   "photo": "rafa",
-   "att": 1,
-   "c": "Evitar errores por miedo a equivocarse limita el crecimiento técnico. En ingeniería de software y en proyectos reales, tropezar al salir de la zona de confort entrega retroalimentación valiosa para mejorar arquitectura, hábitos y criterio.",
-   "i": "• El error como fuente de diagnóstico y aprendizaje real.\n• Riesgos de permanecer en retos triviales donde nada falla.\n• Resiliencia y documentación de lecciones aprendidas tras cada tropiezo.",
-   "g": "Asumir cada cuatrimestre un desafío técnico fuera de mi zona cómoda y registrar en mis repositorios los problemas encontrados y cómo se resolvieron."
-  },
-  {
-   "id": "v02",
-   "day": 27,
-   "t": "09:00",
-   "e": "",
-   "kind": "Demostración",
-   "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "6.ª Demostración de Proyectos Integradores 2026",
-   "who": "Área de Tecnologías de la Información",
-   "photo": "",
-   "att": 1,
-   "c": "Observar las soluciones de otros equipos confirma que la calidad técnica debe ir acompañada de una presentación clara del problema, la arquitectura y el impacto real para el usuario final.",
-   "i": "• Diversidad de soluciones web, móviles e IoT presentadas por estudiantes de TI.\n• Importancia de demostrar flujos funcionales en vivo sin perder claridad.\n• Comparación de enfoques arquitectónicos y diseño de interfaz.",
-   "g": "Preparar la presentación de SICPES con una demo fluida de extremo a extremo, métricas claras y respaldo técnico bien estructurado."
-  },
-  {
-   "id": "v03",
-   "day": 27,
-   "t": "10:30",
-   "e": "11:00",
-   "kind": "Magistral",
-   "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Conferencia magistral del atleta Duilio Jared Carrillo González",
-   "who": "Atleta Duilio Jared Carrillo González",
+   "place": "Cancha techada de la UTXJ",
+   "title": "EL FRENÓN",
+   "who": "Duilio Jared Carrillo González",
    "photo": "duilio",
    "att": 1,
-   "c": "El alto rendimiento deportivo y el desarrollo de software comparten la misma base: la disciplina diaria pesa más que la motivación pasajera. La constancia sostenida en los días difíciles es la que produce resultados sólidos.",
-   "i": "• Entrenamiento constante y preparación mental bajo presión competitiva.\n• Construcción de metas de largo plazo a partir de hábitos diarios.\n• Superación de rachas adversas sin abandonar el objetivo.",
-   "g": "Sostener una rutina semanal fija de estudio técnico, resolución de problemas y mejora continua de mis proyectos."
+   "c": "Los momentos críticos —\"el frenón\"— ponen a prueba la preparación previa, la disciplina diaria y el temple mental. En el alto rendimiento deportivo como en la ingeniería de software, los resultados sólidos se construyen con constancia todos los días, incluso cuando no hay motivación.",
+   "i": "• Resiliencia y control mental ante imprevistos y presión competitiva.\n• Disciplina diaria por encima de la inspiración pasajera.\n• Cómo levantarse tras un tropiezo y convertir la presión en enfoque.",
+   "g": "Mantener una rutina semanal constante de práctica técnica, pruebas y mejora continua de mis proyectos sin esperar condiciones perfectas."
   },
   {
    "id": "v04",
    "day": 27,
-   "t": "11:00",
-   "e": "11:30",
+   "t": "10:30",
+   "e": "11:10",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "¿IA-tu sabes?",
+   "place": "Cancha techada de la UTXJ",
+   "title": "IA- ¿tú sabes ?",
    "who": "L.S.C.A. Raúl Eduardo Gonzalez Argote",
    "photo": "",
    "att": 1,
@@ -548,12 +525,12 @@ window.NEXT={
   {
    "id": "v05",
    "day": 27,
-   "t": "11:30",
-   "e": "12:00",
+   "t": "11:10",
+   "e": "11:50",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Copilotos en el aula: código, algoritmos y el futuro de la educación con IA",
+   "place": "Cancha techada de la UTXJ",
+   "title": "Copilotos en el Aula: Código, Algoritmos y el Futuro de la Educación con IA",
    "who": "Ing. Fernando Alberto Aguilar Cano",
    "photo": "fernando",
    "att": 1,
@@ -568,9 +545,9 @@ window.NEXT={
    "e": "13:30",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
+   "place": "Cancha techada de la UTXJ",
    "title": "¿De qué escuela vienes?",
-   "who": "I.T.I.C. Rodolfo J. Cuevas Cabrera",
+   "who": "I.T.I.C Rodolfo J. Cuevas Cabrera",
    "photo": "",
    "att": 1,
    "c": "La institución de origen no define el techo profesional de un ingeniero: lo que abre puertas en la industria es la capacidad demostrada para resolver problemas reales, trabajar en equipo y entregar software confiable.",
@@ -584,8 +561,8 @@ window.NEXT={
    "e": "14:15",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Del código al dato: construyendo la tecnología del futuro",
+   "place": "Cancha techada de la UTXJ",
+   "title": "Del Código al Dato: Construyendo la Tecnología del Futuro",
    "who": "Ing. Uriel Arturo Leal Romero",
    "photo": "",
    "att": 1,
@@ -600,8 +577,8 @@ window.NEXT={
    "e": "15:00",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Más allá del producto: personas, procesos e innovación",
+   "place": "Cancha techada de la UTXJ",
+   "title": "Más Allá del Producto: Personas, Procesos e Innovación",
    "who": "I.T.I.C. Edith Calva Pacheco",
    "photo": "",
    "att": 1,
@@ -616,8 +593,8 @@ window.NEXT={
    "e": "15:45",
    "kind": "Magistral",
    "mode": "Presencial",
-   "place": "Cancha techada",
-   "title": "Ecosistemas digitales",
+   "place": "Cancha techada de la UTXJ",
+   "title": "Ecosistemas Digitales",
    "who": "M.B.A. Perla Salcedo Sánchez",
    "photo": "",
    "att": 1,
@@ -632,7 +609,7 @@ window.NEXT={
    "e": "",
    "kind": "Clausura",
    "mode": "Presencial",
-   "place": "Cancha techada",
+   "place": "Cancha techada de la UTXJ",
    "title": "Clausura del congreso",
    "who": "Comité organizador",
    "photo": "",

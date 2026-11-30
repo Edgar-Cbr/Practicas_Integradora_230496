@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-const N = window.NEXT, E = N.EVENTS, KEY = 'next26-ecv-230496-v4';
+const N = window.NEXT, E = N.EVENTS, KEY = 'next26-ecv-230496-v5';
 const DAYS = { 23: 'Lun 23', 24: 'Mar 24', 25: 'Mié 25', 26: 'Jue 26', 27: 'Vie 27', all: 'Todos' };
 const DLONG = {
   23: 'Lunes 23 de noviembre',
